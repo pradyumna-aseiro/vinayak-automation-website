@@ -284,6 +284,23 @@
       ]
     },
     {
+      "route": "/products/conveyor-safety-switches/pull-cord-switch",
+      "name": "Pull Cord Switch",
+      "manufacturer": "Jayashree",
+      "whyListed": "VAP's existing listing; its old text matched Jayashree's pull cord switch page; rewritten 2026-11-22 from Jayashree's published models",
+      "image": "existing site image, unchanged",
+      "sources": [
+        {
+          "title": "Conveyor Safety Switches - Jayashree Electrodevices (Pull Cord Switch models SW-4030 and SW-4038)",
+          "url": "https://jayashree-electrodevices.com/conveyor-safety-switches/"
+        },
+        {
+          "title": "Pull Cord Switch - Jayashree Electrodevices (contacts, enclosures, accessories)",
+          "url": "https://jayashree-electrodevices.com/conveyor_safety/pull-cord-switch/"
+        }
+      ]
+    },
+    {
       "route": "/products/conveyor-safety-switches/jayashree-sw-4311-belt-load-monitor",
       "name": "Belt load monitor",
       "manufacturer": "Jayashree",

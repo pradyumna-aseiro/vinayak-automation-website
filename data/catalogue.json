@@ -2463,7 +2463,7 @@
     "slug": "conveyor-safety-switches",
     "name": "Conveyor safety switches",
     "headline": "Protection along the line.",
-    "description": "Jayashree belt sway, pull cord, belt tear, belt load and limit switches, and the Belt Watch indication system, for conveyor protection.",
+    "description": "Jayashree belt sway, pull cord (rope), belt tear, belt load and limit switches, and the Belt Watch indication system, for conveyor protection.",
     "brand": "Jayashree",
     "image": "/images/services/convey-2.jpg",
     "selection": [
@@ -2539,16 +2539,70 @@
       {
         "slug": "pull-cord-switch",
         "name": "Pull Cord Switch",
+        "seoTitle": "Jayashree Pull Cord (Rope) Switch for Conveyors",
         "group": "",
         "image": "/images/services/convey-1.jpg",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Pull Cord Switch with Terminal Box & Lamp A sophisticated pull cord switch that is designed to avoid spurious tripping or accidental resets (snap action) and ensure that the switch will operate after long periods of unused (double break silver-cadmium tipped contacts)."
+            "text": "An emergency-stop switch from Jayashree Electrodevices, operated by a rope run along the length of a conveyor so that anyone beside the belt can stop it by pulling the rope. The snap-action mechanism is designed to avoid spurious tripping or accidental resets, and to operate after long periods unused. Once pulled, the switch stays operated until it is reset by hand at the switch."
+          },
+          {
+            "type": "heading",
+            "text": "Specifications"
+          },
+          {
+            "type": "feature",
+            "text": "Action : 1-0, manual reset at the switch"
+          },
+          {
+            "type": "feature",
+            "text": "Contacts : silver-cadmium alloy tipped, double break with wide contact separation; 1NO+1NC, 2NO+2NC, 1NO+3NC or 3NO+3NC"
+          },
+          {
+            "type": "feature",
+            "text": "Enclosure : pressure die-cast aluminium (SW-4030 series, SW-4038EL), industrial polymer (SW-4038HC) for chemical, fertilizer and seashore sites, or flameproof LM-6 cast aluminium or cast iron"
+          },
+          {
+            "type": "feature",
+            "text": "Protection : IP66 (SW-4030 series) or IP65 (SW-4038 series)"
+          },
+          {
+            "type": "feature",
+            "text": "Indication : mechanical flag (SW-4030HA) or LED lamp for 110/240 V AC and 24 V DC (SW-4030HL, SW-4038EL)"
+          },
+          {
+            "type": "feature",
+            "text": "Terminal box : on SW-4030 models, SW-4038HC and SW-4038HFP; SW-4038EFP and SW-4038EL are economy models without one"
+          },
+          {
+            "type": "feature",
+            "text": "Flameproof : SW-4038EFP and SW-4038HFP, CMRI certified"
+          },
+          {
+            "type": "feature",
+            "text": "Accessories : rope, hook, clamp, tension spring, turn-buckle and anchor hook"
+          },
+          {
+            "type": "heading",
+            "text": "Where it is used"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pull cord switches are mounted along a belt conveyor as its emergency stop. They are used with belt sway switches, and can report to a Belt Watch master unit so the control room sees which switch was pulled. Tell us the conveyor length, which sides need a rope, the environment and whether a flameproof, polymer or lamp version is needed, and we will confirm the number of switches and accessories with your quotation."
           }
         ],
+        "models": [
+          "SW-4030H22/11",
+          "SW-4030HA22/11",
+          "SW-4030HL22/11",
+          "SW-4038EL22/11",
+          "SW-4038HC22/11",
+          "SW-4038EFP22/11",
+          "SW-4038HFP22/11"
+        ],
         "legacyIds": [],
-        "source": "conveyor-safety-switches.html"
+        "source": "https://jayashree-electrodevices.com/conveyor-safety-switches/"
       },
       {
         "slug": "belt-watch-master-and-sensor-units",

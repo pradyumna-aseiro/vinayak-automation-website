@@ -53,7 +53,7 @@ export const quoteUrl = (product?: string) =>
 export const whatsappUrl = (product?: string) =>
   "https://wa.me/917893715471?text=" +
   encodeURIComponent(
-    `Hello Vinayak, I'd like a quote${product ? ` for ${product}` : ""} (from vinayakautomation.com).`,
+    `Hello VAP, I'd like a quote${product ? ` for ${product}` : ""} (from vinayakautomation.com).`,
   );
 // Index of the block productSummary draws its text from, or -1 for the fallback.
 export const summaryBlockIndex = (p: Product) => {

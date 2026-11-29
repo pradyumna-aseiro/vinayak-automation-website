@@ -2481,7 +2481,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "A self-resetting conveyor switch from Jayashree Electrodevices that operates when the belt sways beyond its permissible limit. The design allows over-travel of the actuating roller, and the switching mechanism is isolated from the roller."
+            "text": "A self-resetting belt sway switch (BSS) from Jayashree Electrodevices that operates when the belt sways beyond its permissible limit. The design allows over-travel of the actuating roller, and the switching mechanism is isolated from the roller."
           },
           {
             "type": "heading",
@@ -2538,7 +2538,7 @@
       },
       {
         "slug": "pull-cord-switch",
-        "name": "Pull Cord Switch",
+        "name": "Pull Cord (Rope) Switch",
         "seoTitle": "Jayashree Pull Cord (Rope) Switch for Conveyors",
         "group": "",
         "image": "/images/services/convey-1.jpg",

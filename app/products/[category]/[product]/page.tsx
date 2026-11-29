@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, ArrowLeft } from "lucide-react";
+import { Phone, ArrowLeft, MessageCircle } from "lucide-react";
 import {
   Breadcrumbs,
   Button,
@@ -17,6 +17,7 @@ import {
   productSummary,
   summaryBlockIndex,
   quoteUrl,
+  whatsappUrl,
   site,
 } from "@/lib/catalogue";
 import { metadata as seo } from "@/lib/seo";
@@ -103,6 +104,14 @@ export default async function ProductPage({
             <p className="lead">{productSummary(p)}</p>
             <div className="product-actions">
               <Button href={quoteUrl(p.name)}>Request a quotation</Button>
+              <a
+                className="plain-link"
+                href={whatsappUrl(`${brand} ${p.name}`)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle size={16} /> WhatsApp us
+              </a>
               <a className="plain-link" href={"tel:" + site.tel}>
                 <Phone size={16} /> Talk to our team
               </a>

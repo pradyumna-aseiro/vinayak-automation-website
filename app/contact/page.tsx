@@ -1,9 +1,9 @@
 import { PhoneNumbers } from "@/components/phone-numbers";
 import { Breadcrumbs } from "@/components/ui";
 import { ContactForm } from "@/components/contact-form";
-import { site } from "@/lib/catalogue";
+import { site, whatsappUrl } from "@/lib/catalogue";
 import { metadata as seo } from "@/lib/seo";
-import { Phone, Mail, MapPin, ArrowUpRight } from "lucide-react";
+import { Phone, Mail, MapPin, ArrowUpRight, MessageCircle } from "lucide-react";
 export const metadata = seo(
   "Contact & request a quotation",
   "Contact Vinayak Automation Products in Hyderabad for product quotations and system integration. Call 040-27804951 or send your requirements.",
@@ -45,6 +45,15 @@ export default async function Contact({
             <div>
               <span className="small-label">Email us</span>
               <a href={"mailto:" + site.email}>{site.email}</a>
+            </div>
+          </div>
+          <div className="contact-item">
+            <MessageCircle size={21} />
+            <div>
+              <span className="small-label">WhatsApp us</span>
+              <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
+                +91 78937 15471
+              </a>
             </div>
           </div>
           <div className="contact-item">

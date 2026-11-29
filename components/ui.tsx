@@ -7,11 +7,13 @@ import {
   ChevronRight,
   Mail,
   MapPin,
+  MessageCircle,
 } from "lucide-react";
 import {
   categories,
   site,
   quoteUrl,
+  whatsappUrl,
   cardItem,
   type Category,
   type Product,
@@ -243,6 +245,10 @@ export function Footer() {
             <a href={"mailto:" + site.email}>
               <Mail size={15} />
               {site.email}
+            </a>
+            <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
+              <MessageCircle size={15} />
+              WhatsApp us
             </a>
             <address className="address">
               <MapPin size={17} />

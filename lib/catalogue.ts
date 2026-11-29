@@ -48,6 +48,13 @@ export const productUrl = (c: Category, p: Product) =>
   `/products/${c.slug}/${p.slug}`;
 export const quoteUrl = (product?: string) =>
   product ? `/contact?product=${encodeURIComponent(product)}` : "/contact";
+// Owner's WhatsApp (2026-11-29). "(from vinayakautomation.com)" lets sales
+// count website leads that arrive on WhatsApp.
+export const whatsappUrl = (product?: string) =>
+  "https://wa.me/917893715471?text=" +
+  encodeURIComponent(
+    `Hello VAP, I'd like a quote${product ? ` for ${product}` : ""} (from vinayakautomation.com).`,
+  );
 // Index of the block productSummary draws its text from, or -1 for the fallback.
 export const summaryBlockIndex = (p: Product) => {
   const para = p.blocks.findIndex((b) => b.type === "paragraph" && b.text);

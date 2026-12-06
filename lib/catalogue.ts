@@ -12,6 +12,9 @@ export type Product = {
   brand?: string;
   // Model or series codes a buyer may type into the part finder.
   models?: string[];
+  // Slugs in the same category shown first under "Explore this range" (e.g. the solids
+  // fork switch pointing to the liquid ones, which buyers otherwise never find).
+  seeAlso?: string[];
   blocks: Block[];
   legacyIds: string[];
   source: string;

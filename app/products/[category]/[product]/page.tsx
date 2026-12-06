@@ -68,7 +68,9 @@ export default async function ProductPage({
   const p = c?.products.find((p) => p.slug === product);
   if (!c || !p) notFound();
   const brand = productBrand(c, p);
-  const related = c.products.filter((x) => x.slug !== p.slug).slice(0, 3);
+  const others = c.products.filter((x) => x.slug !== p.slug);
+  const picked = (p.seeAlso ?? []).flatMap((slug) => others.filter((x) => x.slug === slug));
+  const related = [...picked, ...others.filter((x) => !picked.includes(x))].slice(0, 3);
   // The lead paragraph already shows the summary, which is taken from one of the
   // blocks. Skip that block below so the same text is not printed twice.
   const summaryIndex = summaryBlockIndex(p);

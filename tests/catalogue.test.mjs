@@ -38,3 +38,11 @@ test("catalogue has ten categories, unique routes, and real product images", () 
     }
   }
 });
+test("seeAlso slugs point to other products in the same category", () => {
+  for (const c of categories)
+    for (const p of c.products)
+      for (const slug of p.seeAlso ?? []) {
+        assert.notEqual(slug, p.slug);
+        assert.ok(c.products.some((x) => x.slug === slug), `${p.slug} -> ${slug}`);
+      }
+});

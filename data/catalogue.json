@@ -2805,13 +2805,14 @@
     "products": [
       {
         "slug": "vital-vibrating-fork-level-sensor-switch-for-solids",
+        "seeAlso": ["elixir-tuning-fork-level-sensor-switch-for-liquids", "elixir-t-uni-vibrating-fork-type-level-sensor-for-liquids-in-hygienic-applications"],
         "name": "VITAL- Vibrating Fork Level Sensor/Switch for Solids",
         "group": "Point level switches",
         "image": "/media/products/vital-vibrating-fork-level-sensor-switch-for-solids.webp",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Compact vibrating fork level switch for free-flowing solids, granules and powders"
+            "text": "Compact vibrating fork level switch for free-flowing solids, granules and powders. For liquids, see the ELIXIR vibrating (tuning) fork level switch, or Elixir-T-Uni for hygienic applications."
           },
           {
             "type": "feature",
@@ -2844,13 +2845,14 @@
       },
       {
         "slug": "elixir-tuning-fork-level-sensor-switch-for-liquids",
+        "seeAlso": ["elixir-t-uni-vibrating-fork-type-level-sensor-for-liquids-in-hygienic-applications", "vital-vibrating-fork-level-sensor-switch-for-solids"],
         "name": "ELIXIR- Tuning Fork Level Sensor/Switch for Liquids",
         "group": "Point level switches",
         "image": "/media/products/elixir-tuning-fork-level-sensor-switch-for-liquids.webp",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Elixir-Liquid Level Switch for sticky, corrosive, agitated, splashing, foaming liquids, suitable for liquids with viscosity up to 10,000 cp"
+            "text": "Vibrating (tuning) fork level switch for liquids: sticky, corrosive, agitated, splashing and foaming liquids with viscosity up to 10,000 cp. For hygienic applications see Elixir-T-Uni; for solids, VITAL."
           },
           {
             "type": "feature",
@@ -2887,13 +2889,14 @@
       },
       {
         "slug": "elixir-t-uni-vibrating-fork-type-level-sensor-for-liquids-in-hygienic-applications",
+        "seeAlso": ["elixir-tuning-fork-level-sensor-switch-for-liquids", "vital-vibrating-fork-level-sensor-switch-for-solids"],
         "name": "Elixir-T-Uni: Vibrating Fork Type Level Sensor for Liquids in Hygienic Applications",
         "group": "Point level switches",
         "image": "/media/products/elixir-t-uni-vibrating-fork-type-level-sensor-for-liquids-in-hygienic-applications.webp",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Elixir-T-Uni-Compact Tubular Vibrating Fork Level Limit Switch (suitable for all kinds of liquids having viscosity up to 10,000 cp & density greater than or equal to 0.7gm/cc)"
+            "text": "Elixir-T-Uni-Compact Tubular Vibrating Fork Level Limit Switch (suitable for all kinds of liquids having viscosity up to 10,000 cp & density greater than or equal to 0.7gm/cc). For general liquid duty, see ELIXIR; for solids, VITAL."
           },
           {
             "type": "feature",

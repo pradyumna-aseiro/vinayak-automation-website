@@ -1205,6 +1205,15 @@ th {
 .related-section h2 {
   font-size: 34px;
 }
+.related-section > .lead {
+  margin-top: 18px;
+  max-width: 70ch;
+}
+th a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .contact-grid {
   display: grid;
   grid-template-columns: 0.85fr 1.3fr;

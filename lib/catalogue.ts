@@ -47,6 +47,16 @@ export const site = {
   established: 2007,
 };
 export const productBrand = (c: Category, p: Product) => p.brand || c.brand;
+// Search title. Buyers search make and model, and most names carry only the model
+// ("TW series worm geared units"), so the make goes first unless already there.
+export const productTitle = (c: Category, p: Product) => {
+  if (p.seoTitle) return p.seoTitle;
+  const name = c.slug === "field-instruments" ? `${p.name} · ${p.group}` : p.name;
+  const brand = productBrand(c, p).replace(" Electronics", "");
+  const short = brand.replace("CG-", "");
+  // Panels are our own build, not a manufacturer's product.
+  return c.slug === "control-panels" || name.includes(short) ? name : `${brand} ${name}`;
+};
 export const productUrl = (c: Category, p: Product) =>
   `/products/${c.slug}/${p.slug}`;
 export const quoteUrl = (product?: string) =>

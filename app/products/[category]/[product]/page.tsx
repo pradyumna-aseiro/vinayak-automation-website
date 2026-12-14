@@ -13,6 +13,7 @@ import { PhotoOnRequest } from "@/components/product-card";
 import {
   categories,
   productBrand,
+  productTitle,
   productUrl,
   productSummary,
   summaryBlockIndex,
@@ -52,7 +53,7 @@ export async function generateMetadata({
   const p = c?.products.find((p) => p.slug === product);
   if (!c || !p) return {};
   return seo(
-    p.seoTitle ?? (c.slug === "field-instruments" ? `${p.name} · ${p.group}` : p.name),
+    productTitle(c, p),
     searchDescription(p.name, p.group, productSummary(p)),
     productUrl(c, p),
     p.image || undefined,

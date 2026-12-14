@@ -68,6 +68,14 @@ const searchCopy: Record<string, { title: string; description: string }> = {
       "Transtech and Bonfiglioli worm, heli-worm, double worm and in-line helical gearboxes and gear motors, supplied from Hyderabad. Ask Vinayak Automation for a quote.",
   },
 };
+// The two switches buyers mix up. Every entry is taken from the two product pages.
+const switchComparison = [
+  ["Operated by", "The belt, when it runs off track and pushes the roller", "A person, by pulling the rope"],
+  ["What it is for", "Stopping the conveyor or raising an alarm when the belt sways", "Emergency stop from beside the conveyor"],
+  ["Where it is mounted", "Along both sides of the belt", "Along the conveyor, with a rope run along its length"],
+  ["Reset", "Automatic", "By hand, at the switch"],
+  ["Flameproof models", "SW-4028EFP, SW-4028HFP", "SW-4038EFP, SW-4038HFP"],
+];
 export async function generateMetadata({
   params,
 }: {
@@ -144,6 +152,44 @@ export default async function CategoryPage({
             categoryName={c.name}
           />
         </section>
+        {c.slug === "conveyor-safety-switches" && (
+          <section className="related-section">
+            <h2>Belt sway switch or pull cord switch?</h2>
+            <p className="lead">
+              They do different jobs and are used together on a belt conveyor.
+              A belt sway switch (BSS) watches the belt; a pull cord switch
+              (PCS) lets people stop it.
+            </p>
+            <div className="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <td></td>
+                    <th scope="col">
+                      <Link href="/products/conveyor-safety-switches/belt-sway-switch">
+                        Belt sway switch (BSS)
+                      </Link>
+                    </th>
+                    <th scope="col">
+                      <Link href="/products/conveyor-safety-switches/pull-cord-switch">
+                        Pull cord switch (PCS)
+                      </Link>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {switchComparison.map(([label, sway, pull]) => (
+                    <tr key={label}>
+                      <th scope="row">{label}</th>
+                      <td>{sway}</td>
+                      <td>{pull}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
       </div>
       <EnquiryBanner
         title={

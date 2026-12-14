@@ -1841,6 +1841,7 @@
       {
         "slug": "series-rm2211",
         "name": "Series: RM2211",
+        "seoTitle": "Jayashree RM2211 Speed Switch",
         "group": "Speed Switches",
         "image": "/media/products/series-rm2211.webp",
         "blocks": [
@@ -1855,6 +1856,7 @@
       {
         "slug": "series-rme211",
         "name": "Series: RME211",
+        "seoTitle": "Jayashree RME211 Speed Switch",
         "group": "Speed Switches",
         "image": "/media/products/series-rme211.webp",
         "blocks": [
@@ -1869,6 +1871,7 @@
       {
         "slug": "series-rme261",
         "name": "Series: RME261",
+        "seoTitle": "Jayashree RME261 Speed Switch with Digital Display",
         "group": "Speed Switches",
         "image": "/media/products/series-rme261.webp",
         "blocks": [
@@ -1883,6 +1886,7 @@
       {
         "slug": "series-rmp211",
         "name": "Series: RMP211",
+        "seoTitle": "Jayashree RMP211 DIN Rail Speed Switch",
         "group": "Speed Switches",
         "image": "/images/services/ss-4.jpg",
         "blocks": [
@@ -1897,6 +1901,7 @@
       {
         "slug": "series-rmp611",
         "name": "Series: RMP611",
+        "seoTitle": "Jayashree RMP611 Universal Speed Switch",
         "group": "Speed Switches",
         "image": "/images/services/ss-5.jpg",
         "blocks": [
@@ -1911,6 +1916,7 @@
       {
         "slug": "series-rm-d131-d151",
         "name": "Series: RM D131/D151",
+        "seoTitle": "Jayashree RM D131 / D151 Compact Speed Switch",
         "group": "Speed Switches",
         "image": "",
         "blocks": [
@@ -1925,6 +1931,7 @@
       {
         "slug": "tilt-switch-series-sw-4211",
         "name": "TILT SWITCH (Series SW 4211)",
+        "seoTitle": "Jayashree SW 4211 Tilt Switch Level Sensor",
         "group": "Level Sensing",
         "image": "/media/products/tilt-switch-series-sw-4211.webp",
         "blocks": [
@@ -1939,6 +1946,7 @@
       {
         "slug": "diaphragm-type-bin-monitor-series-bls-301m",
         "name": "DIAPHRAGM TYPE BIN MONITOR (Series BLS 301M)",
+        "seoTitle": "Jayashree BLS 301M Diaphragm Type Bin Monitor",
         "group": "Level Sensing",
         "image": "/media/products/diaphragm-type-bin-monitor-series-bls-301m.webp",
         "blocks": [
@@ -2007,6 +2015,7 @@
       {
         "slug": "rf-point-level-sensor-disk-type-series-sw-6201",
         "name": "RF POINT LEVEL SENSOR DISK TYPE (Series SW 6201)",
+        "seoTitle": "Jayashree SW 6201 RF Point Level Sensor, Disk Type",
         "group": "Level Sensing",
         "image": "/media/products/rf-point-level-sensor-disk-type-series-sw-6201.webp",
         "blocks": [
@@ -2021,6 +2030,7 @@
       {
         "slug": "ultrasonic-level-sensor-series-sw-3051",
         "name": "ULTRASONIC LEVEL SENSOR (Series SW 3051)",
+        "seoTitle": "Jayashree SW 3051 Ultrasonic Level Sensor",
         "group": "Level Sensing",
         "image": "/media/products/ultrasonic-level-sensor-series-sw-3051.webp",
         "blocks": [
@@ -2475,13 +2485,21 @@
       {
         "slug": "belt-sway-switch",
         "name": "Belt Sway Switch",
-        "seoTitle": "Jayashree Belt Sway Switch for Conveyors",
+        "seoTitle": "Belt Sway Switch (BSS) for Conveyors, Jayashree",
         "group": "",
         "image": "/images/services/convey-2.jpg",
         "blocks": [
           {
             "type": "paragraph",
             "text": "A self-resetting belt sway switch (BSS) from Jayashree Electrodevices that operates when the belt sways beyond its permissible limit. The design allows over-travel of the actuating roller, and the switching mechanism is isolated from the roller."
+          },
+          {
+            "type": "heading",
+            "text": "What does BSS mean on a conveyor?"
+          },
+          {
+            "type": "paragraph",
+            "text": "BSS stands for belt sway switch: the safety switch that detects a conveyor belt running off track. When the belt moves sideways and pushes the roller past its permissible limit, the switch operates, so the conveyor can be stopped or an alarm raised. It works alongside the pull cord switch (PCS), which a person operates by pulling a rope."
           },
           {
             "type": "heading",
@@ -6507,6 +6525,7 @@
       {
         "slug": "transtech-tw-series-worm-gearboxes",
         "name": "TW series worm geared units",
+        "seoTitle": "Transtech TW Series Worm Gearbox, TW30 to TW150",
         "group": "Worm gearboxes",
         "image": "/media/products/transtech-tw-series-worm-gearboxes.webp",
         "brand": "Transtech",
@@ -6574,6 +6593,7 @@
       {
         "slug": "transtech-th-series-inline-helical-gearboxes",
         "name": "TH series in-line helical geared units",
+        "seoTitle": "Transtech TH Series Helical Gearbox, TH20 to TH80",
         "group": "Helical gearboxes",
         "image": "/media/products/transtech-th-series-inline-helical-gearboxes.webp",
         "brand": "Transtech",
@@ -6698,6 +6718,7 @@
       {
         "slug": "transtech-tw-tw-series-double-worm-gearboxes",
         "name": "TW/TW series double worm gearboxes",
+        "seoTitle": "Transtech TW/TW Series Double Worm Gearbox",
         "group": "Worm gearboxes",
         "image": "/media/products/transtech-tw-tw-series-double-worm-gearboxes.webp",
         "brand": "Transtech",

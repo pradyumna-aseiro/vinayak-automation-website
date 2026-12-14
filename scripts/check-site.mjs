@@ -76,6 +76,15 @@ for (const old of [
   const r = await fetch(origin + old);
   if (r.status !== 404) failures.push(`Expected 404 ${old}, got ${r.status}`);
 }
+// Buyers search make and model, so every manufacturer's product names its make.
+for (const c of data)
+  for (const p of c.products) {
+    if (c.slug === "control-panels") continue;
+    const path = `/products/${c.slug}/${p.slug}`;
+    const make = (p.brand || c.brand).replace(/^CG-| Electronics$/g, "");
+    if (!records.find((r) => r.path === path)?.title.includes(make))
+      failures.push(`${path}: title lacks ${make}`);
+  }
 const invalid = await fetch(origin + "/api/contact", {
   method: "POST",
   headers: { "content-type": "application/json" },

@@ -9,6 +9,7 @@ const routes = [
   "/products",
   "/contact",
   "/privacy",
+  "/careers/accountant",
   ...data.flatMap((c) => [
     "/products/" + c.slug,
     ...c.products.map((p) => `/products/${c.slug}/${p.slug}`),

@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/products",
     "/contact",
     "/privacy",
+    "/careers/accountant",
     ...categories.flatMap((c) => [
       "/products/" + c.slug,
       ...c.products.map((p) => productUrl(c, p)),

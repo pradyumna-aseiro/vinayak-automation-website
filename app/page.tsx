@@ -243,14 +243,19 @@ export default function Home() {
       >
         <div className="container careers-grid">
           <div className="careers-copy">
-            <h2 id="careers-title">
-              We&apos;re hiring engineers in Hyderabad.
-            </h2>
+            <h2 id="careers-title">We&apos;re hiring in Hyderabad.</h2>
             <p>
               Vinayak Automation Products is looking for engineers, both
               freshers and experienced, to work with our team in Secunderabad,
               Hyderabad on automation products, application support and system
               integration.
+            </p>
+            <p>
+              We also need an accountant at our Secunderabad office.{" "}
+              <Link href="/careers/accountant">
+                Read the accountant role and how to apply
+              </Link>
+              .
             </p>
             <h3>Disciplines</h3>
             <ul className="careers-disciplines">
@@ -293,7 +298,8 @@ export default function Home() {
             <h3 className="form-panel-title">Apply online</h3>
             <p>
               Fields marked optional can be left blank. Add a LinkedIn profile
-              or a link to your CV if you have one.
+              or a link to your CV if you have one. For the accountant role,
+              apply by email instead.
             </p>
             <CareersForm />
           </div>

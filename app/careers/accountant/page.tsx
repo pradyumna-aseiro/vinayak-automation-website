@@ -4,7 +4,7 @@
 import type { ReactNode } from "react";
 import { Breadcrumbs, Button } from "@/components/ui";
 import { site } from "@/lib/catalogue";
-import { metadata as seo } from "@/lib/seo";
+import { jsonLd, metadata as seo } from "@/lib/seo";
 export const metadata = seo(
   "Accountant job in Secunderabad",
   "Vinayak Automation Products is hiring an accountant for its Secunderabad office: bookkeeping, GST returns, reconciliation and inventory in Tally Prime and Zoho Books. At least two years' experience, on-site.",
@@ -12,6 +12,38 @@ export const metadata = seo(
 );
 const to = ["pratiksha@aseiro.in", site.email];
 const apply = `mailto:${to.join(",")}?subject=${encodeURIComponent("Application: Accountant")}`;
+// Google for Jobs. Facts only from this page: no salary, employment type or closing
+// date were given, so they are left out (all optional).
+const jobPosting = {
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  title: "Accountant",
+  datePosted: "2026-12-15",
+  description:
+    "<p>We are looking for a diligent, detail-oriented accountant to manage our day-to-day financial operations: accurate financial records, regular internal audits and timely financial reporting and tax compliance.</p>" +
+    "<p><strong>What you will do</strong></p><ul><li>Daily bookkeeping and data entry in our accounting software.</li><li>Internal audits reconciling bank statements, supplier and vendor ledgers, and inventory records.</li><li>GST compliance, including GSTR-2B and GSTR-3B returns, with invoices and credit notes documented and filed.</li><li>Maintain the inventory master with accurate stock values.</li><li>Help prepare regular financial reports for management.</li></ul>" +
+    "<p><strong>What you need</strong></p><ul><li>At least two years of experience in finance and accounting.</li><li>Hands-on Tally Prime (or Tally ERP 9) and Zoho Books or a similar ERP, plus MS Excel.</li><li>On-site at our Secunderabad office every day.</li></ul>" +
+    `<p>Email your CV to ${to.join(" and ")} with "Accountant" in the subject line.</p>`,
+  hiringOrganization: {
+    "@type": "Organization",
+    "@id": site.url + "/#business",
+    name: site.name,
+    sameAs: site.url,
+    logo: site.url + "/media/vap-lockup.png",
+  },
+  jobLocation: {
+    "@type": "Place",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "No. 10-2-2/10, Meghana East End Apartment, West Marredpally",
+      addressLocality: "Secunderabad",
+      addressRegion: "Telangana",
+      postalCode: "500026",
+      addressCountry: "IN",
+    },
+  },
+  directApply: false,
+};
 function Section({
   id,
   title,
@@ -39,6 +71,10 @@ const Item = ({ lead, children }: { lead: string; children: ReactNode }) => (
 export default function Accountant() {
   return (
     <div className="container">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLd(jobPosting) }}
+      />
       <Breadcrumbs
         items={[{ name: "Careers", href: "/#careers" }, { name: "Accountant" }]}
       />
